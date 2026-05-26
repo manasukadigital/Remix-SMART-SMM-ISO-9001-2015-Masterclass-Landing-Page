@@ -1,0 +1,8 @@
+{
+  "name": "Remix: SMART SMM ISO 9001:2015 Masterclass Landing Page",
+  "description": "An elegant, highly responsive landing page for the SMART SMM ISO 9001:2015 Masterclass course.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
