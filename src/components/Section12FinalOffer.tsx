@@ -40,11 +40,30 @@ export function Section12FinalOffer() {
             className="w-full max-w-md mx-auto text-center"
           >
             <p className="text-slate-700 font-medium mb-6">
-              Mulai pahami ISO dengan cara yang lebih praktis, ringan, dan mudah dipahami hari ini.
+              Mulai pahami ISO dengan cara yang lebih praktis, ringan, dan mudah dipahami hari ini bersama:
             </p>
+            <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm text-left mb-8">
+               <h3 className="text-lg font-bold text-slate-900 mb-4 border-b border-slate-100 pb-3">
+                 SMART SMM ISO 9001:2015 MASTERCLASS
+               </h3>
+               <ul className="space-y-3">
+                 {[
+                   "62 Modul Step-by-Step",
+                   "AI Assistant Pembelajaran",
+                   "Podcast Audio",
+                   "Slide & Mindmap Interaktif",
+                   "Lifetime Access"
+                 ].map((item, idx) => (
+                   <li key={idx} className="flex items-start gap-3">
+                     <span className="text-green-500 shrink-0">✅</span>
+                     <span className="text-sm font-medium text-slate-700">{item}</span>
+                   </li>
+                 ))}
+               </ul>
+            </div>
             <CTAButton
               className="w-full text-base sm:text-xl py-4 sm:py-5 shadow-2xl shadow-red-500/30 whitespace-normal text-center h-auto leading-snug"
-              text="SAYA MAU AKSES SMART SMM ISO SEKARANG"
+              text="SAYA MAU AKSES SMART SMM MASTERCLASS"
             />
             <p className="mt-6 text-sm text-slate-400 font-medium tracking-wide px-2 sm:px-0">
               Upgrade Skill ISO Anda Hari Ini & Bangun Value Profesional Yang Lebih Tinggi di Dunia Industri

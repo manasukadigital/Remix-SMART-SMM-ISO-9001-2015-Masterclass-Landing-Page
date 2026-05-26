@@ -52,15 +52,23 @@ export function Section3Product() {
     <section className="bg-slate-50 py-14 sm:py-20 lg:py-24 overflow-hidden">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center mb-16">
+          <motion.p
+            initial={{ opacity: 0, y: 10 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-sm font-bold tracking-widest text-blue-600 uppercase mb-3"
+          >
+            POWERED BY SMART LEARNING SYSTEM™
+          </motion.p>
           <motion.h2
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-5xl font-display uppercase"
           >
-            SMART LEARNING{" "}
-            <span className="text-blue-600 block sm:inline mt-2 sm:mt-0">
-              SYSTEM™
+            SMART SMM ISO{" "}
+            <span className="text-amber-500 block sm:inline mt-2 sm:mt-0">
+              9001:2015 MASTERCLASS
             </span>
           </motion.h2>
           <motion.p
@@ -80,8 +88,8 @@ export function Section3Product() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.4 }}
-            src="https://i.ibb.co.com/KzfX7ksp/Chat-GPT-Image-May-26-2026-11-17-40-AM.png"
-            alt=""
+            src="https://i.ibb.co.com/YFZRsXNX/Chat-GPT-Image-May-26-2026-07-38-36-PM.png"
+            alt="Mockup SMART SMM ISO Masterclass"
             referrerPolicy="no-referrer"
             loading="lazy"
             decoding="async"

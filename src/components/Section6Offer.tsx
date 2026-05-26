@@ -23,9 +23,10 @@ export function Section6Offer() {
               initial={{ opacity: 0, y: 10 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="text-3xl font-bold tracking-tight text-white sm:text-4xl"
+              className="text-2xl font-bold tracking-tight text-white sm:text-3xl leading-relaxed"
             >
-              Yang Akan Anda Dapatkan Hari Ini
+              Yang Akan Anda Dapatkan di <br className="hidden sm:block" />
+              <span className="text-amber-500 font-extrabold text-3xl sm:text-4xl mt-2 block">SMART SMM ISO 9001:2015 <br className="hidden sm:block"/> MASTERCLASS</span>
             </motion.h2>
           </div>
 
@@ -84,7 +85,6 @@ export function Section6Offer() {
               <div className="mt-8">
                 <CTAButton
                   className="w-full"
-                  text="SAYA MAU MULAI MEMAHAMI ISO DENGAN LEBIH MUDAH"
                 />
                 <p className="mt-4 text-xs text-slate-500 font-medium text-center">
                   *Akses promo spesial dapat ditutup sewaktu-waktu.

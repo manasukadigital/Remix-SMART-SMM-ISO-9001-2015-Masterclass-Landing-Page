@@ -8,7 +8,7 @@ interface CTAButtonProps {
 }
 
 export function CTAButton({
-  text = "SAYA MAU MULAI MEMAHAMI ISO DENGAN LEBIH MUDAH",
+  text = "SAYA MAU AKSES SMART SMM MASTERCLASS",
   className = "",
   href = "https://smartbook.myscalev.com/masterclasssmart-smm-iso-9001-2025",
 }: CTAButtonProps) {
